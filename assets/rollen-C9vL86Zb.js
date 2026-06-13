@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DGeXAQPT.js";var t=e();function n(){return(0,t.jsxs)(`section`,{className:`rounded-lg bg-white p-6 shadow`,children:[(0,t.jsx)(`h2`,{className:`text-2xl font-bold text-orange-700`,children:`Rollen`}),(0,t.jsx)(`p`,{className:`mt-2 text-gray-800`,children:`Hier findest du die Rollen im Team.`})]})}export{n as component};
